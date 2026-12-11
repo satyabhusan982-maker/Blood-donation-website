@@ -2,9 +2,7 @@
 
 **BloodSetu** is a blood donation awareness website designed to connect blood donors with people who need blood. It provides a simple and user-friendly interface to encourage blood donation, spread awareness, and help users find nearby blood banks.
 
-##  Live Demo
 
-Add your deployed website link here.
 
 ##  Project Overview
 
@@ -21,7 +19,7 @@ BloodSetu aims to make blood donation information more accessible and encourage 
 - **Modern UI:** Clean layout with attractive sections and visual elements.
 - **Navigation:** Easy access to different sections of the website.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - HTML5
 - CSS3
